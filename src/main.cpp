@@ -20,5 +20,5 @@ void loop()
     // خاموش کردن موتور
     digitalWrite(MOSFET_PIN, LOW);
 
-    delay(10000);    // 10 ثانیه
+    delay(5000);    // 10 ثانیه
 }
